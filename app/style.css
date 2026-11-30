@@ -789,3 +789,101 @@ footer{
 .page.active{
     display: block ;
 }
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+/*
+
+.layout {
+  --bg: #000;
+  --panel: #090909;
+  --border: #2a2a2e;
+  --text: #ececef;
+  --muted: #9a9aa3;
+
+  display: grid;
+  grid-template-columns: 250px minmax(0, 980px);
+  gap: 14px;
+  align-items: start;
+  min-height: 100vh;
+  padding: 36px 32px;
+  background: var(--bg);
+  color: var(--text);
+}
+
+.card {
+  position: sticky;
+  top: 24px;
+  padding: 20px 22px;
+  background: var(--panel);
+  border: 1px solid var(--border);
+  border-radius: 10px;
+}
+
+.avatar {
+  display: block;
+  width: 175px;
+  height: 175px;
+  margin: 0 auto 16px;
+  border-radius: 50%;
+  object-fit: cover;
+  border: 3px solid #1c1c1f;
+}
+
+.name { margin: 0 0 10px; font-size: 18px; font-weight: 500; }
+.bio { margin: 0 0 20px; font-size: 13px; line-height: 1.55; }
+
+.links { list-style: none; margin: 0; padding: 0; display: grid; gap: 12px; font-size: 13px; }
+.links li { display: flex; align-items: center; gap: 12px; }
+.links a { color: inherit; text-decoration: none; }
+.links a:hover { text-decoration: underline; }
+
+.main { padding-left: 14px; }
+.main h1 {
+  margin: 0 0 24px;
+  padding-bottom: 14px;
+  font-size: 28px;
+  font-weight: 400;
+  border-bottom: 1px solid var(--border);
+}
+
+.section { margin-bottom: 40px; padding-bottom: 8px; }
+.section + .section { border-top: 1px solid var(--border); padding-top: 24px; }
+
+.sectionTitle {
+  margin: 0 0 24px;
+  padding-bottom: 10px;
+  font-size: 12px;
+  font-weight: 400;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  color: var(--muted);
+  border-bottom: 1px solid var(--border);
+}
+
+.entry { margin-bottom: 28px; }
+.entryHead { display: flex; justify-content: space-between; gap: 24px; }
+.entry h4 { margin: 0; font-size: 18px; font-weight: 500; }
+.entry p { margin: 4px 0 0; }
+.entryMeta { text-align: right; font-size: 14px; white-space: nowrap; line-height: 1.6; }
+.muted { color: var(--muted); }
+.entry ul { margin: 14px 0 0; padding-left: 20px; line-height: 1.9; font-size: 15px; }
+
+@media (max-width: 800px) {
+  .layout { grid-template-columns: 1fr; padding: 16px; }
+  .card { position: static; }
+  .main { padding-left: 0; }
+  .entryHead { flex-direction: column; gap: 6px; }
+  .entryMeta { text-align: left; }
+}*/
