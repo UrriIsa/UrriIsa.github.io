@@ -114,61 +114,8 @@ export const sections: SectionItem[] = [
 
 
 
-  {
-    title: "Teaching & Mentorship",
-    items: [
-
-        {
-            title : "Web Development Course Mentoring and Proffesor",
-            subtitle: "Escuela Nacional Preparatoria No.6 - Web Development course",
-            date: "2026",
-            bullets:[
-                "Instructor for the Database and SQL module", 
-                "A support website was developed to prevent students from dropping out of specialized technical programs."
-            ],
-            badge: {label:"See the project results", href:"https://github.com/UrriIsa/ENP6-CW26-E3/tree/develop"}
-        },
-        {
-            title : "Web Development Course Mentoring and Proffesor",
-            subtitle: "Escuela Nacional Preparatoria No.6 - Web Development course",
-            date: "2025",
-            bullets:[
-                "Instructor for the JavaScript and CSS module.", 
-                "An interactive music player was developed using the YouTube API"
-            ],
-            badge: {label:"See the project results", href:"https://github.com/UrriIsa/ENP6-CW25-E8"}
-        },
-    ],
-  },
 
 
-    {
-    title: "Presentations",
-    items: [
-
-        {
-            title : "Xilotecas en evolución: herramientas digitales y curaduría especializada para el futuro de las colecciones",
-
-            subtitle: "XXIII Mexican Botanical Congress, Villahermosa, Tabasco, Mexico",
-            date: "2025",
-            
-        },
-        {
-            title : "Rumbo a una nomenclatura actualizada: implementación de un código accesible para el usuario",
-
-            subtitle: "Simposio de Estudiantes (SiEs) del Instituto de Biología UNAM, Categoría licenciatura.",
-
-            date: "2025",
-        },
-        {
-            title : "Automatización y Análisis de la Diversidad de Maderas en la Xiloteca-IB a través de R",
-
-            subtitle: "Simposio de Estudiantes (SiEs) dentro del marco del 95 aniversario del Instituto de Biología UNAM, Categoría licenciatura.",
-
-            date: "2024",
-        },
-    ],
-  },
 
 
 
@@ -189,53 +136,5 @@ export const sections: SectionItem[] = [
     ],
   },
 */
-  {
-    title: "Science Outreach & Community Engagement",
-    items: [
-
-        {
-            title : "Science Communicator & Web Developer",
-
-            subtitle: "Colectivo Impulso STEAM (STEAM Impulse Collective), Self-managed Youth Collective - INJUVE.",
-            date: "Jun 2026 - Present",
-            bullets:[
-                "Co-founded and actively contribute to a self-managed youth collective supported by the Instituto de la Juventud INJUVE (Youth Institute) , dedicated to science outreach and STEAM education.",
-                "Designed and developed the collective\’s interactive website using HTML, CSS, and JavaScript to promote scientific ethics, digital humanities, and open science among youth."
-            ],
-        },
-
-        {
-            title : "Academic Tutor - Jóvenes Hacia la Investigación",
-            subtitle: "Xiloteca del Herbario Nacional de México, Instituto de Biología, UNAM",
-            date: "2025",
-            bullets:[
-                "Academic tutor for a high school student in the \“Estancia Corta 2025\” program.",
-
-                "Support with code review in R, documentation of functions and modules using roxygen2, and setting up workflows on GitHub."
-            ],
-            
-        },
-    ],
-  },
-
-
-
-
-
-  {
-    title: "Awards and Honors",
-    items: [
-
-        {
-            title : "",
-
-            subtitle: "",
-            date: "",
-            bullets:[
-                ""
-            ],
-        },
-    ],
-  },
 
 ];
