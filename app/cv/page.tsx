@@ -1,82 +1,105 @@
 import Image from "next/image";
 import {profile, sections} from "@/data/cv"
 import type { EntryItem, SectionItem } from '@/data/cv';
+import SectionNav from "@/components/SectionNav"
 
-import Link from 'next/link';
+const slugify = (s:string) =>
+    s.normalize("NFD")
+    .replace(/[\u0300-\u036f]/g, "")
+    .toLowerCase()
+    .replace(/[^a-z0-9]+/g, "-")
+    .replace(/(^-|-$)/g, "");
 
-function Sidebar(){
-    const { name, photo, bio, links } = profile;
-    return (
-        <aside className='cvCard'>
-            <Image className='avatar' src={photo} alt={name} width={175} height={175} priority />
+type NavItem = {id : string, title: string} ;
 
-            <h2 className='cardTitle'>{name}</h2>
-            <p className='cardDesc'>{bio}</p>
-            <ul className='links'>
-                {links.map( ({label, href, icon}) => (
-                    <li key={label}>
-                        <span aria-hidden="true">{icon}</span>
-                        {href ? <a href={href}>{label}</a> : <span>{label}</span> }
-                    </li>
-                ))}
-            </ul>
+function Sidebar({navItems} : {navItems : NavItem[]}){
+    const {name, photo, bio, links } = profile ;
+    return(
+        <aside className='cvSide'>
+            {/*
+            <div className='cvCard'>
+                <Image className='avatar' src={photo} alt={name} width={140} height={140} priority />
+
+                <h2 className='cardTitle'>{name}</h2>
+
+                <p className='cardDesc'>{bio}</p>
+
+                <ul className='links'>
+                    {links.map(({label, href, icon}) => (
+                        <li key={label}>
+                            <span aria-hidden="true" >{icon}</span>
+                            {href ? <a href={href}>{label}</a> : <span>{label}</span> }
+                        </li>
+                    ))}
+                </ul>
+            </div> */}
+            <SectionNav items={navItems} />
         </aside>
     );
-
 }
 
-function Entry ( {title, subtitle, date, place, bullets, badge } : EntryItem){
+function Entry({title, subtitle, date, place, bullets, badge} : EntryItem){
     return(
-        <article>
-            <div>
+        <article className='cvEntry'>
+            <header className='cvEntryHead'>
                 <div>
-                    <h4>{title}</h4>
-                    <p>{subtitle}</p>
+                    <h4 className='cvEntryTitle'>{title}</h4>
+                    <p className='cvEntrySub'>{subtitle}</p>
                 </div>
 
-                <div>
-                    <div>{date}</div>
-                    <div>{date}</div>
+                <div className='cvEntryMeta'>
+                    <span className='cvDate'>{date}</span>
+                    {place && <span>{place}</span>}
                 </div>
-            </div>
+            </header>
 
-            <ul>
-                {bullets.map((b)=> (
-                    <li key={b}>{b}</li>
-                ))}
-            </ul>
+            {bullets?.length ? (
+                <ul>
+                    {bullets.map((b) => (
+                        <li key={b}>{b}</li>
+                    ))}
+                </ul>
+            ) : null}
 
             {badge &&
                 (badge.href ? (
-                    <Link href={badge.href} className="badge">
-                        {badge.label}
-                    </Link>
+                    <a className='cvBadge' href={badge.href} target='_blank' rel='noopener noreferrer'>{badge.label}
+                    </a>
                 ) : (
-                    <span className="badge">{badge.label}</span>
+                    <span className='cvBadge'>{badge.label}</span>
             ))}
         </article>
     );
 }
 
-function Section ( {title, items} : SectionItem){
+function Section ( {title, items, index} : SectionItem & {index : number}){
     return (
-        <section>
-            <h3>{title}</h3>
+        <section id={slugify(title)} className='cvSection'>
+            <h3 className='cvSectionHead'>
+                <span className='cvNum'>{String(index+1).padStart(2, "0")}</span>
+                {title}
+            </h3>
             {items.map((item) => (
-                <Entry key={item.title} {...item} />
+                <Entry key={item.title + item.date} {...item} />
             ))}
         </section>
     );
 }
 
 export default function CV() {
+    const navItems = sections.map((s) => ({id : slugify(s.title), title:s.title}));
+
     return (
-        <div>
-            <Sidebar />
+        
+        <div className='cvPage'>
+            <Sidebar navItems={navItems}/>
             <main>
-                <h1>CV</h1>
-                {sections.map((s) => (
-                    <Section key={s.title} {...s} />
+                <p className='sectionLabel'>Resume</p>
+                <h1 className='sectionTitle'>
+                    Curriculum <span className='outline'>Vitae</span>
+                </h1>
+                {sections.map((s,i) => (
+                    <Section key={s.title} index={i}{...s} />
                 ))}
             </main>
         </div>
