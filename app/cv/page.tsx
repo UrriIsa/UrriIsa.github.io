@@ -38,7 +38,8 @@ function Sidebar({navItems} : {navItems : NavItem[]}){
     );
 }
 
-function Entry({title, subtitle, date, place, bullets, badge} : EntryItem){
+
+function Entry({title, subtitle, date, place, bullets=[], badge} : EntryItem){
     return(
         <article className='cvEntry'>
             <header className='cvEntryHead'>
@@ -53,13 +54,13 @@ function Entry({title, subtitle, date, place, bullets, badge} : EntryItem){
                 </div>
             </header>
 
-            {bullets?.length ? (
-                <ul>
+            {bullets.length > 0 && (
+                <ul className='cvBullets'>
                     {bullets.map((b) => (
                         <li key={b}>{b}</li>
                     ))}
                 </ul>
-            ) : null}
+            )}
 
             {badge &&
                 (badge.href ? (
