@@ -6,7 +6,7 @@ export type EntryItem = {
   subtitle: string;
   date: string;
   place?: string;
-  bullets: string[];
+  bullets?: string[];
   badge?: Badge;
 };
 
@@ -53,7 +53,7 @@ export const sections: SectionItem[] = [
   },
 
   {
-    title: "Research Experience",
+    title: "Research",
     items: [
       {
         title: "Undergraduate Research Assistant (Servicio Social) — Web Developing",
@@ -97,59 +97,25 @@ export const sections: SectionItem[] = [
   },
 
   {
-    title: "Projects",
+    title: "Experience",
     items: [
 
         {
-            title : "",
+            title : "Proyecto PAPIME - Simulation Competition for Industrial Engineering Students",
 
-            subtitle: "",
-            date: "",
+            subtitle: "Facultad de Ingeniería, UNAM",
+            date: "Aug 2026 - Dec 2026",
             bullets:[
-                ""
+                "Development of instructional materials to support simulation-based learning: (1) Translation of R code into Python, (2) GitHub user guide, (3) Creation of exercises for analyzing input data."
             ],
         },
     ],
   },
 
-  {
-    title: "Presentations",
-    items: [
 
-        {
-            title : "Xilotecas en evolución: herramientas digitales y curaduría especializada para el futuro de las colecciones",
-
-            subtitle: "XXIII Mexican Botanical Congress, Villahermosa, Tabasco, Mexico",
-            date: "2025",
-            bullets:[
-                ""
-            ],
-        },
-        {
-            title : "Rumbo a una nomenclatura actualizada: implementación de un código accesible para el usuario",
-
-            subtitle: "Simposio de Estudiantes (SiEs) del Instituto de Biología UNAM, Categoría licenciatura.",
-
-            date: "2025",
-            bullets:[
-                ""
-            ],
-        },
-        {
-            title : "Automatización y Análisis de la Diversidad de Maderas en la Xiloteca-IB a través de R",
-
-            subtitle: "Simposio de Estudiantes (SiEs) dentro del marco del 95 aniversario del Instituto de Biología UNAM, Categoría licenciatura.",
-
-            date: "2024",
-            bullets:[
-                ""
-            ],
-        },
-    ],
-  },
 
   {
-    title: "Teaching",
+    title: "Teaching & Mentorship",
     items: [
 
         {
@@ -172,6 +138,71 @@ export const sections: SectionItem[] = [
             ],
             badge: {label:"See the project results", href:"https://github.com/UrriIsa/ENP6-CW25-E8"}
         },
+    ],
+  },
+
+
+    {
+    title: "Presentations",
+    items: [
+
+        {
+            title : "Xilotecas en evolución: herramientas digitales y curaduría especializada para el futuro de las colecciones",
+
+            subtitle: "XXIII Mexican Botanical Congress, Villahermosa, Tabasco, Mexico",
+            date: "2025",
+            
+        },
+        {
+            title : "Rumbo a una nomenclatura actualizada: implementación de un código accesible para el usuario",
+
+            subtitle: "Simposio de Estudiantes (SiEs) del Instituto de Biología UNAM, Categoría licenciatura.",
+
+            date: "2025",
+        },
+        {
+            title : "Automatización y Análisis de la Diversidad de Maderas en la Xiloteca-IB a través de R",
+
+            subtitle: "Simposio de Estudiantes (SiEs) dentro del marco del 95 aniversario del Instituto de Biología UNAM, Categoría licenciatura.",
+
+            date: "2024",
+        },
+    ],
+  },
+
+
+
+/*
+  {
+    title: "Selected Projects",
+    items: [
+
+        {
+            title : "",
+
+            subtitle: "",
+            date: "",
+            bullets:[
+                ""
+            ],
+        },
+    ],
+  },
+*/
+  {
+    title: "Science Outreach & Community Engagement",
+    items: [
+
+        {
+            title : "Science Communicator & Web Developer",
+
+            subtitle: "Colectivo Impulso STEAM (STEAM Impulse Collective), Self-managed Youth Collective - INJUVE.",
+            date: "Jun 2026 - Present",
+            bullets:[
+                "Co-founded and actively contribute to a self-managed youth collective supported by the Instituto de la Juventud INJUVE (Youth Institute) , dedicated to science outreach and STEAM education.",
+                "Designed and developed the collective\’s interactive website using HTML, CSS, and JavaScript to promote scientific ethics, digital humanities, and open science among youth."
+            ],
+        },
 
         {
             title : "Academic Tutor - Jóvenes Hacia la Investigación",
@@ -182,8 +213,29 @@ export const sections: SectionItem[] = [
 
                 "Support with code review in R, documentation of functions and modules using roxygen2, and setting up workflows on GitHub."
             ],
-            badge: {label:"See the project results", href:"https://github.com/UrriIsa/ENP6-CW25-E8"}
+            
         },
     ],
   },
+
+
+
+
+
+  {
+    title: "Awards and Honors",
+    items: [
+
+        {
+            title : "",
+
+            subtitle: "",
+            date: "",
+            bullets:[
+                ""
+            ],
+        },
+    ],
+  },
+
 ];
