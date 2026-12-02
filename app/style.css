@@ -122,7 +122,7 @@ img {
 /* ---------------- |~ DIVIDER ---------------- */
 
 .sectionDivider{
-    height: 1px ;
+    height: 2px ;
     background: linear-gradient(to right, transparent, var(--border), transparent) ; /*por defecto lo extiende de arriba-abajo, con el to right le decimos que de izquierda a derecha haga el gradiente*/
     margin: 0 80px ;
 }
@@ -791,6 +791,173 @@ footer{
 }
 
 
+/*--------------------------------------------------------------------------------*/
+
+
+.cvPage{
+    display: grid ;
+    grid-template-columns: 290px minmax(0, 1fr) ;
+    gap: 60px ;
+    padding: 130px 0 100px ; /* el navbar es fixed, deja espacio arriba */
+    align-items: start ;
+}
+
+/* ---- Sidebar (sticky) ---- */
+.cvSide{
+    position: sticky ;
+    top: 110px ;
+    display: grid ;
+    gap: 20px ;
+    max-height: calc(100vh - 130px) ;
+    overflow-y: auto ;
+    scrollbar-width: none ;
+}
+.cvSide::-webkit-scrollbar{ display: none ; }
+
+.cvCard{
+    background: var(--surface) ;
+    border: 1px solid var(--border) ;
+    border-radius: var(--radius) ;
+    padding: 28px 24px ;
+}
+.cvPage .avatar{
+    width: 140px ;
+    height: 140px ;
+    margin: 0 auto 20px ;
+    border-radius: 50% ;
+    object-fit: cover ;
+    border: 2px solid var(--acid) ;
+}
+.cvCard .cardTitle{ font-size: 18px ; text-align: center ; }
+.cvCard .cardDesc{ font-size: 16px ; line-height: 1.6 ; text-align: center ; margin-bottom: 22px ; }
+
+.cvPage .links{
+    list-style: none ;
+    display: grid ;
+    gap: 12px ;
+    padding-top: 20px ;
+    border-top: 1px solid var(--border) ;
+    font-size: 16px ;
+}
+.cvPage .links li{ display: flex ; align-items: center ; gap: 12px ; color: var(--muted) ; }
+.cvPage .links a{ transition: color var(--transition) ; }
+.cvPage .links a:hover{ color: var(--acid) ; }
+
+/* ---- Navegación entre secciones ---- */
+.cvNav{ display: grid ; gap: 4px ; }
+.cvNavLabel{
+    font-size: 17px ;
+    letter-spacing: 0.2em ;
+    text-transform: uppercase ;
+    color: var(--lavender) ;
+    margin-bottom: 8px ;
+}
+.cvNav a{
+    display: flex ;
+    align-items: center ;
+    gap: 12px ;
+    padding: 8px 12px ;
+    border-left: 2px solid var(--border) ;
+    font-size: 17px ;
+    letter-spacing: 0.1em ;
+    text-transform: uppercase ;
+    color: var(--muted) ;
+    transition: color var(--transition), border-color var(--transition), padding var(--transition) ;
+}
+.cvNav a span{ font-family: var(--fontDisplay) ; font-size: 11px ; }
+.cvNav a:hover, .cvNav a.active{
+    color: var(--acid) ;
+    border-color: var(--acid) ;
+    padding-left: 18px ;
+}
+
+/* ---- Secciones y entradas ---- */
+.cvSection{ scroll-margin-top: 110px ; margin-bottom: 80px ; } /* evita que el navbar tape el título */
+
+.cvSectionHead{
+    display: flex ;
+    align-items: center ;
+    gap: 16px ;
+    margin-bottom: 30px ;
+    font-family: var(--fontMono) ;
+    font-size: 20px ;
+    font-weight: 400 ;
+    letter-spacing: 0.2em ;
+    text-transform: uppercase ;
+    color: var(--lavender) ;
+}
+.cvSectionHead::after{
+    content: '' ;
+    flex: 1 ;
+    height: 1px ;
+    background: linear-gradient(to right, var(--border), transparent) ;
+}
+.cvNum{ font-family: var(--fontDisplay) ; font-weight: 700 ; color: var(--acid) ; }
+
+.cvEntry{
+    background: var(--surface) ;
+    border: 1px solid var(--border) ;
+    border-radius: var(--radius) ;
+    padding: 28px 30px ;
+    margin-bottom: 16px ;
+    transition: transform var(--transition), border-color var(--transition) ;
+}
+.cvEntry:hover{ transform: translateY(-4px) ; border-color: var(--acid) ; }
+
+.cvEntryHead{ display: flex ; justify-content: space-between ; gap: 24px ; margin-bottom: 16px ; }
+.cvEntryTitle{
+    font-family: var(--fontDisplay) ;
+    font-size: 27px ;
+    font-weight: 700 ;
+    line-height: 1.25 ;
+    margin-bottom: 6px ;
+}
+.cvEntrySub{ font-size: 16px ; color: var(--muted) ; }
+.cvEntryMeta{
+    display: grid ;
+    gap: 2px ;
+    align-content: start ;
+    text-align: right ;
+    font-size: 16px ;
+    color: var(--muted) ;
+    white-space: nowrap ;
+}
+.cvDate{ color: var(--acid) ; }
+
+.cvBullets{ list-style: none ; display: grid ; gap: 8px ; font-size: 18px ; line-height: 1.6 ; color: var(--text) ; }
+.cvBullets li{ position: relative ; padding-left: 22px ; }
+.cvBullets li::before{ content: '▹' ; position: absolute ; left: 0 ; color: var(--acid) ; }
+
+.cvBadge{
+    display: inline-block ;
+    margin-top: 18px ;
+    padding: 6px 14px ;
+    border: 1px dashed var(--border) ; /* "coming soon": punteado y apagado */
+    border-radius: 100px ;
+    font-size: 15px ;
+    letter-spacing: 0.1em ;
+    text-transform: uppercase ;
+    color: var(--muted) ;
+}
+a.cvBadge{ /* con enlace: sólido y verde */
+    border-style: solid ;
+    border-color: rgba(199, 245, 59, 0.5) ;
+    color: var(--acid) ;
+    transition: background var(--transition), color var(--transition) ;
+}
+a.cvBadge:hover{ background: var(--acid) ; color: var(--surface) ; }
+
+/* ---- Móvil ---- */
+@media (max-width: 900px){
+    .cvPage{ grid-template-columns: 1fr ; gap: 30px ; padding-top: 110px ; }
+    .cvSide{ position: static ; max-height: none ; }
+    .cvNav{ display: flex ; gap: 8px ; overflow-x: auto ; }
+    .cvNavLabel{ display: none ; }
+    .cvNav a{ border: 1px solid var(--border) ; border-radius: 100px ; white-space: nowrap ; padding: 8px 14px ; }
+    .cvNav a:hover, .cvNav a.active{ padding-left: 14px ; border-color: var(--acid) ; }
+    .cvEntryHead{ flex-direction: column ; gap: 8px ; }
+    .cvEntryMeta{ text-align: left ; white-space: normal ; }
+}
 
 
 
