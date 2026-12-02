@@ -1,30 +1,9 @@
-'use client'
+import EntryPage from "@/components/EntryPage";
+import { sections } from "@/data/publications";
 
-import Link from 'next/link';
+export const metadata = { title: "Publications" };
 
-export default function Home() {
-    return (
-    <>
-      {/* Mantenimiento */}
-        <section className="me">
-            <div className="meTextCol">
-
-                <h1 className="meName">
-                    Page Under Maintenance
-                </h1>
-
-                <p className="meDesc">
-                    Please return to the home page
-                </p>
-
-                <div className="meCTAs">
-                    <Link className="btn btnGhost" href="/">
-                        HOME PAGE
-                    </Link>
-                </div>
-
-            </div>
-        </section>
-    </>
-    )
+export default function Publications() {
+  return <EntryPage label="Research" title="Selected" outline="Publications" sections={sections} />;
 }
+
