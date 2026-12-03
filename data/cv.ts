@@ -45,8 +45,8 @@ export const sections: SectionItem[] = [
         date: "Aug 2022 - Jul 2024",
         place: "Mexico City",
         bullets: [
-          "GPA: 3.6 / 4.0",
-          "Databases, Programming, Networks, Hardware Management",
+          "GPA: 3.84 / 4.0",
+          "Coursework : Operating systems, Structured programming, Object-oriented programming, Databases",
         ],
       },
     ],
