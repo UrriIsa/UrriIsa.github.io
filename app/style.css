@@ -271,7 +271,7 @@ body::before{
 
 .meDesc{
     /*font-style: italic ;*/
-    font-size: 17px ;
+    font-size: 20px ;
     color: var(--muted) ;
     max-width: 700px ;
     margin-bottom: 35px ;
@@ -469,6 +469,9 @@ body::before{
     position: relative ;
 }
 
+p{
+    font-size:18px;
+}
 .sectionLabel{
     font-size: 15px ;
     letter-spacing: 0.2em ;
@@ -669,7 +672,7 @@ body::before{
 
 .cardTitle{
     font-family: var(--fontDisplay) ;
-    font-size: 20px ;
+    font-size: 25px ;
     font-weight: 700 ;
     line-height: 1.2 ;
     margin-bottom: 8px ;
@@ -735,7 +738,7 @@ body::before{
 }
 
 .contactSub{
-    font-size: 16px ;
+    font-size: 18px ;
     color: var(--muted) ;
     max-width: 600px ;
     margin: 0 auto 48px ;
@@ -755,7 +758,7 @@ body::before{
     padding: 12px 20px ;
     border: 1px solid var(--border) ;
     border-radius: 100px ;
-    font-size: 12px ;
+    font-size: 14px ;
     letter-spacing: 0.1em ;
     text-transform: uppercase ;
     color: var(--muted) ;
