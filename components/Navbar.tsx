@@ -8,7 +8,7 @@ const links = [
     {label : 'Home', href : '/'},
     {label : 'Portfolio', href : '/portfolio'},
     {label : 'Presentations', href : '/presentaciones'},
-    {label : 'Publications', href : '/publicaciones'},
+    // {label : 'Publications', href : '/publicaciones'},
     {label : 'Teaching', href : '/ensenanza'},
     {label : 'CV', href : '/cv'}
 ] // constante de datos, arreglo con los objetos 
